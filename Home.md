@@ -1,3 +1,1 @@
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQ7a71v2Cx0Wxm_gcfPqc5OMCLRdOlJ5eiaBDTHHVUj_jJSqWG4)Welcome to the SneakyBuffalo07.github.io wiki!
-<!DOCYTYPE>
-<title>Hey Guys</title>
+![blue, red, white ,person, older, gun, ](https://vignette.wikia.nocookie.net/overwatch/images/c/c3/Soldier76_portrait.png/revision/latest?cb=20160429041023)
