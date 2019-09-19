@@ -1,1 +1,1 @@
-![blue, red, white ,person, older, gun, ](https://vignette.wikia.nocookie.net/overwatch/images/c/c3/Soldier76_portrait.png/revision/latest?cb=20160429041023)
+![blue, red, white ,person, older, gun, ][Soldier 76]((https://vignette.wikia.nocookie.net/overwatch/images/c/c3/Soldier76_portrait.png/revision/latest?cb=20160429041023))
